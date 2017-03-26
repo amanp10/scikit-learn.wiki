@@ -45,10 +45,10 @@ At a particular node, three situations may arise, considering the number of samp
 This task would include parallelizing several aspects of the Decision Tree induction at node splitting.
 
 + Parallelizing split finding among samples -
-This task would disrtribute the samples among workers, then find the best split among them for a particular feature.
+This task would distribute the samples among workers, then find the best split among them for a particular feature.
 
 + Parallelizing split finding among features -
-This task would disrtribute the features among workers, then find the best split among them for a particular node.
+This task would distribute the features among workers, then find the best split among them for a particular node.
 
 + Parallelizing split finding at different nodes (at same level) -
 The process of split finding can be done parallely at two different nodes, having the same parent.
