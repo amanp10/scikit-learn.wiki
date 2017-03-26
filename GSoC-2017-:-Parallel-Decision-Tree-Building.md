@@ -1,7 +1,8 @@
 # About Me:
 
 I am currently pursuing my B.Tech from Indian Institute of Technology, Varanasi. I am a keen software developer and not very new to the open source community. Python is my preferred language for software development, on which I have been working for the past 2 years. Previously, I have developed a social-networking based website, [URL](http://protected-tor-4410.herokuapp.com), using Python/Django and other languages/utilities. I have also worked on a Machine Learning based project for Movie Success Prediction, [URL](https://github.com/amanp10/MovieSuccessPrediction). I have basic knowledge of Cython as well.
-My GitHub Profile: [amanp10](https://www.github.com/amanp10)
+
+### My GitHub Profile: [amanp10](https://www.github.com/amanp10)
 
 # Contributions:
 
@@ -17,9 +18,11 @@ Fixes #7987: It adds the Embarrassingly Parallel helper in GaussianProcessRegres
 # Abstract:
 
 This project aims to parallelize the process of Decision Tree induction itself. This would be done by changing the very basic of the Decision Tree code in Cython. The motivation for this project is mainly to serve the purpose of parallelizing Gradient Boost (GBRT - Gradient Boosted Regression Trees) algorithm which uses an ensemble of Decision Trees, [See #3628](https://github.com/scikit-learn/scikit-learn/issues/3628). Proper Unit Tests, Doctests, Documentation (along with examples) are a must. Since this project involves parallelization, Benchmark tests will be added sufficiently. The Benchmarks would be added for some standard and some custom datasets.
-Reference : ["A Streaming Parallel Decision Tree Algorithm" Yael Ben-Haim, Elad Tom-Tov](http://www.jmlr.org/papers/volume11/ben-haim10a/ben-haim10a.pdf)
+Reference : ["A Streaming Parallel Decision Tree Algorithm" Yael Ben-Haim, Elad Tom-Tov](http://www.jmlr.org/papers/volume11/ben-haim10a/ben-haim10a.pdf).
 
-# Framework: This method would use the following three parallelization techniques ( from [Reference](http://www.jmlr.org/papers/volume11/ben-haim10a/ben-haim10a.pdf) ),
+# Framework:
+
+This method would use the following three parallelization techniques ( from [Reference](http://www.jmlr.org/papers/volume11/ben-haim10a/ben-haim10a.pdf) ),
 
 * Horizontal parallelism (Sample Parallelization) partitions the data so that different processors see different examples.
 * Vertical parallelism (Feature Parallelization) enables different processors to see different attributes.
