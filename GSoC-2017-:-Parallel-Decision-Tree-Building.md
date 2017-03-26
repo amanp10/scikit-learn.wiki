@@ -32,7 +32,8 @@ They will be used in the following ways,
 
 * Parallelization would be used only if the number of samples or feature are greater than a pre-determined limit at any node of the tree.
 * Towards the end of the tree when the sample size would be less, node parallelization would be used. If the number of samples is still large, node parallelization wont be used.
-* At a particular node, three situations may arise, considering the number of samples and features:
+
+At a particular node, three situations may arise, considering the number of samples and features:
 + Number of features are more than some pre-determined limit.
 + Number of samples are more than some pre-determined limit.
 + Both of the above occur simultaneously. In that case sample parallelization would be chosen over feature parallelization.
@@ -100,7 +101,7 @@ The following check would be added in the 'build' method of class DepthFirstTree
 
 * Check for 'max_depth' and 'depth' parameter. Since node parallelization would be done only towards the end of the tree if and when the number of samples is less and sample parallelization won't be necessary.
 
-### Datastructure and related methods for histograms created during the parallel process. See [Reference](http://www.jmlr.org/papers/volume11/ben-haim10a/ben-haim10a.pdf), Page 3.
+Create datastructure and related methods for histograms created during the parallel process. See [Reference](http://www.jmlr.org/papers/volume11/ben-haim10a/ben-haim10a.pdf), Page 3.
 
 ## Week 4 : June 20 - June 26
 ### Inline method for task parallelization.
