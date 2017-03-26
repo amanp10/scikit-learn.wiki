@@ -39,7 +39,7 @@ They will be used in the following ways,
 
 # Tasks:
 
-* Parallelization of Decision Tree induction from the core Cython level.
+### Parallelization of Decision Tree induction from the core Cython level.
 	
 This task would include parallelizing several aspects of the Decision Tree induction at node splitting.
 
@@ -52,7 +52,7 @@ This task would disrtribute the features among workers, then find the best split
 + Parallelizing split finding at different nodes (at same level) -
 The process of split finding can be done parallely at two different nodes, having the same parent.
 
-* Proper Unit tests.
+### Proper Unit tests.
 
 This task involves writing unit tests for testing the new feature. It will be done in the following ways,
 
@@ -62,7 +62,7 @@ This task involves writing unit tests for testing the new feature. It will be do
 
 + For different parameters of Decision Tree in general.
 
-* Proper Benchmark Tests.
+### Proper Benchmark Tests.
 
 This task simply involves Benchmarking the new Parallel feature of Decision Trees (or rather GBRT) for various datasets.
 
@@ -103,23 +103,23 @@ The following check would be added in the 'build' method of class DepthFirstTree
 ### Datastructure and related methods for histograms created during the parallel process. See [Reference](http://www.jmlr.org/papers/volume11/ben-haim10a/ben-haim10a.pdf), Page 3.
 
 ## Week 4 : June 20 - June 26
-###Inline method for task parallelization.
+### Inline method for task parallelization.
 This would mainly include writing the code for using the 'Embarrasingly Parallel' helper in the method. This would call two split processes in parallel if and when the number of samples is less and the node is towards the end of the node. This would also include managing the inputs and outputs of the two splits and building the tree further. Hence, writing the depth checks, sample-size checks and setting the attributes of the node would be some of the work to be done.
 
 ## Week 5 & 6 : June 27 - July 10
-###Develop method 'para_samples' for sample parallelization.
+### Develop method 'para_samples' for sample parallelization.
 This method would be placed in _splitter.pyx and would be called by the 'node_split' method of class BestSplitter, RandomSplitter etc.
 This method would be called if the number of samples is large and parallelization can be helpful.
 It would distribute the samples among the 'n_jobs' workers which would then use the various splitting classes for finding the best split.
 Finally, collect the results, compute the overall result (best split) and return to the caller.
 
 ## Week 7 & 8 : July 11 - July 24
-###Develop method 'para_features' for feature parallelization.
+### Develop method 'para_features' for feature parallelization.
 This method would be placed in _splitter.pyx and would be called by the 'node_split' method of class BestSplitter, RandomSplitter etc. just like the method 'para_samples'.
 This method would be called if the number of features is large. Its function is same as that of 'para_samples' except that it would distribute individual features among the workers instead of partitioning the samples.
 
 ## Week 9 : July 25 - July 31
-###Writing unit tests.
+### Writing unit tests.
 Unit tests will be added in the following ways,
 
 * Testing different 'n_jobs' parameter values.
@@ -131,7 +131,7 @@ Unit tests will be added in the following ways,
 * Testing for Gradient Boost with Decision Trees (GBRT).
 
 ## Week 10 : August 01 - August 07
-###Writing benchmarks.
+### Writing benchmarks.
 Benchmarks for the following would be added,
 
 * Standard datasets: Iris, Boston-House, Forest covertype dataset.
@@ -143,11 +143,11 @@ Benchmarks for the following would be added,
 * Benchmark with varying feature-size.
 
 ## Week 11 : August 08 - August 14
-###Checking for errors and speedups.
+### Checking for errors and speedups.
 This week is mainly to ponder over the results of the Benchmarks and see if any further speedups can be performed by minor changes in the code. Also, if the benchmarks are not satisfactory, weak areas of the code would be analysed and corrected.
 
 ## Week 12 : August 15 - August 21
-###Documentation.
+### Documentation.
 This week will include writing extensive documentation about the changes and new features added in Decision Tree and in turn GBRT. This would include writing doctests, attribute documentation, Notes etc. Also, few examples maybe added to popularise using the parallel feature of Decision Trees.
 
 # Scope:
